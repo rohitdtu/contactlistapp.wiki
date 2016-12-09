@@ -1,0 +1,1 @@
+Contactlist is an application which allows user to enter their details. These details are then saved in Mongodb database. Users can also update their details later. Duplicate details are not allowed.
